@@ -1,15 +1,15 @@
 .dashboard-container {
   padding: 24px;
   background: #f8f9fa;
-  width: 100%;          /* ✅ full width */
-  overflow-x: auto;     /* ✅ enable scroll if table is wider */
+  width: 100%;          
+  overflow-x: auto;   
 }
 
 .book-table {
-  width: 100%;          /* ✅ stretch table */
+  width: 100%;          
   border-collapse: collapse;
   margin-top: 20px;
-  min-width: 1000px;    /* ✅ table keeps layout, scrolls on small screens */
+  min-width: 1000px;    
 }
 
 .book-table th,
@@ -17,7 +17,7 @@
   padding: 12px 15px;
   border-bottom: 1px solid #e0e0e0;
   text-align: left;
-  white-space: nowrap;  /* ✅ prevent breaking text */
+  white-space: nowrap;  
 }
 
 .book-table tr:hover {
@@ -27,7 +27,7 @@
 @media (max-width: 767px) {
   .dashboard-container {
     padding: 8px;
-    overflow-x: auto;   /* ✅ extra safety for mobile */
+    overflow-x: auto;   
   }
   .book-table th,
   .book-table td {

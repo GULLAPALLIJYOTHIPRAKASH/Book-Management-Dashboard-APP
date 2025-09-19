@@ -39,14 +39,7 @@ body{margin:0;background:var(--bg);color:#0f172a}
 .book-form input, .book-form select{padding:8px;border-radius:8px;border:1px solid #e6eef7;margin-top:6px}
 .form-actions{display:flex;gap:8px;justify-content:flex-end;margin-top:6px}
 
-/* small responsive */
-/* @media (max-width:720px){
-  .filters{flex-direction:column}
-  .book-table thead{display:none}
-  .book-table tbody td{display:block;padding:10px;border-bottom:1px solid #eef2ff}
-  .book-table tbody tr{margin-bottom:8px;border-radius:8px;overflow:hidden;background:linear-gradient(180deg,#fff,#fbfdff);box-shadow:0 6px 14px rgba(15,23,42,0.03)}
-  .book-table tbody td:before{content:attr(data-label);font-weight:700;display:inline-block;width:120px;color:var(--muted)}
-} */
+
 
 /* loader */
 .loader{padding:30px;text-align:center;color:var(--muted)}
@@ -63,14 +56,14 @@ body{margin:0;background:var(--bg);color:#0f172a}
   border-radius: 10px;
   padding: 12px;
   box-shadow: 0 6px 18px rgba(15, 23, 42, 0.06);
-  width: 100%;          /* ✅ take full width */
-  overflow-x: auto;     /* ✅ enable horizontal scroll */
+  width: 100%;          
+  overflow-x: auto;     
 }
 
 .book-table {
-  width: 100%;          /* ✅ table always full width of container */
+  width: 100%;         
   border-collapse: collapse;
-  min-width: 1000px;    /* ✅ forces scroll if screen is smaller */
+  min-width: 1000px;    
 }
 
 .book-table thead th {
