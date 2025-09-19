@@ -1,0 +1,812 @@
+{
+  "books": [
+    {
+      "id": 1,
+      "title": "Book Title 1",
+      "author": "Author 41",
+      "genre": "Educational",
+      "publishedYear": 2007,
+      "status": "Available"
+    },
+    {
+      "id": 2,
+      "title": "Book Title 2",
+      "author": "Author 42",
+      "genre": "Science Fiction",
+      "publishedYear": 1988,
+      "status": "Available"
+    },
+    {
+      "id": 3,
+      "title": "Book Title 3",
+      "author": "Author 37",
+      "genre": "Science Fiction",
+      "publishedYear": 2009,
+      "status": "Available"
+    },
+    {
+      "id": 4,
+      "title": "Book Title 4",
+      "author": "Author 45",
+      "genre": "History",
+      "publishedYear": 2003,
+      "status": "Available"
+    },
+    {
+      "id": 5,
+      "title": "Book Title 5",
+      "author": "Author 50",
+      "genre": "Mystery",
+      "publishedYear": 1985,
+      "status": "Available"
+    },
+    {
+      "id": 6,
+      "title": "Book Title 6",
+      "author": "Author 37",
+      "genre": "History",
+      "publishedYear": 1996,
+      "status": "Available"
+    },
+    {
+      "id": 7,
+      "title": "Book Title 7",
+      "author": "Author 15",
+      "genre": "Romance",
+      "publishedYear": 1986,
+      "status": "Issued"
+    },
+    {
+      "id": 8,
+      "title": "Book Title 8",
+      "author": "Author 7",
+      "genre": "History",
+      "publishedYear": 2008,
+      "status": "Issued"
+    },
+    {
+      "id": 9,
+      "title": "Book Title 9",
+      "author": "Author 27",
+      "genre": "Educational",
+      "publishedYear": 2005,
+      "status": "Available"
+    },
+    {
+      "id": 10,
+      "title": "Book Title 10",
+      "author": "Author 16",
+      "genre": "Science Fiction",
+      "publishedYear": 1988,
+      "status": "Available"
+    },
+    {
+      "id": 11,
+      "title": "Book Title 11",
+      "author": "Author 45",
+      "genre": "Fantasy",
+      "publishedYear": 2006,
+      "status": "Issued"
+    },
+    {
+      "id": 12,
+      "title": "Book Title 12",
+      "author": "Author 9",
+      "genre": "Romance",
+      "publishedYear": 2008,
+      "status": "Available"
+    },
+    {
+      "id": 13,
+      "title": "Book Title 13",
+      "author": "Author 41",
+      "genre": "Educational",
+      "publishedYear": 2002,
+      "status": "Issued"
+    },
+    {
+      "id": 14,
+      "title": "Book Title 14",
+      "author": "Author 30",
+      "genre": "Fantasy",
+      "publishedYear": 2016,
+      "status": "Available"
+    },
+    {
+      "id": 15,
+      "title": "Book Title 15",
+      "author": "Author 22",
+      "genre": "Mystery",
+      "publishedYear": 2010,
+      "status": "Available"
+    },
+    {
+      "id": 16,
+      "title": "Book Title 16",
+      "author": "Author 39",
+      "genre": "History",
+      "publishedYear": 2015,
+      "status": "Available"
+    },
+    {
+      "id": 17,
+      "title": "Book Title 17",
+      "author": "Author 6",
+      "genre": "Romance",
+      "publishedYear": 2017,
+      "status": "Issued"
+    },
+    {
+      "id": 18,
+      "title": "Book Title 18",
+      "author": "Author 21",
+      "genre": "History",
+      "publishedYear": 1981,
+      "status": "Issued"
+    },
+    {
+      "id": 19,
+      "title": "Book Title 19",
+      "author": "Author 50",
+      "genre": "Science Fiction",
+      "publishedYear": 2018,
+      "status": "Available"
+    },
+    {
+      "id": 20,
+      "title": "Book Title 20",
+      "author": "Author 4",
+      "genre": "History",
+      "publishedYear": 1988,
+      "status": "Issued"
+    },
+    {
+      "id": 21,
+      "title": "Book Title 21",
+      "author": "Author 9",
+      "genre": "History",
+      "publishedYear": 2007,
+      "status": "Available"
+    },
+    {
+      "id": 22,
+      "title": "Book Title 22",
+      "author": "Author 21",
+      "genre": "Mystery",
+      "publishedYear": 2020,
+      "status": "Issued"
+    },
+    {
+      "id": 23,
+      "title": "Book Title 23",
+      "author": "Author 7",
+      "genre": "History",
+      "publishedYear": 2000,
+      "status": "Available"
+    },
+    {
+      "id": 24,
+      "title": "Book Title 24",
+      "author": "Author 47",
+      "genre": "Romance",
+      "publishedYear": 2005,
+      "status": "Issued"
+    },
+    {
+      "id": 25,
+      "title": "Book Title 25",
+      "author": "Author 22",
+      "genre": "Science Fiction",
+      "publishedYear": 2009,
+      "status": "Issued"
+    },
+    {
+      "id": 26,
+      "title": "Book Title 26",
+      "author": "Author 24",
+      "genre": "History",
+      "publishedYear": 1999,
+      "status": "Available"
+    },
+    {
+      "id": 27,
+      "title": "Book Title 27",
+      "author": "Author 37",
+      "genre": "Fantasy",
+      "publishedYear": 1990,
+      "status": "Issued"
+    },
+    {
+      "id": 28,
+      "title": "Book Title 28",
+      "author": "Author 12",
+      "genre": "Science Fiction",
+      "publishedYear": 2018,
+      "status": "Issued"
+    },
+    {
+      "id": 29,
+      "title": "Book Title 29",
+      "author": "Author 30",
+      "genre": "History",
+      "publishedYear": 2016,
+      "status": "Issued"
+    },
+    {
+      "id": 30,
+      "title": "Book Title 30",
+      "author": "Author 24",
+      "genre": "History",
+      "publishedYear": 2014,
+      "status": "Issued"
+    },
+    {
+      "id": 31,
+      "title": "Book Title 31",
+      "author": "Author 32",
+      "genre": "Fantasy",
+      "publishedYear": 1980,
+      "status": "Available"
+    },
+    {
+      "id": 32,
+      "title": "Book Title 32",
+      "author": "Author 12",
+      "genre": "Science Fiction",
+      "publishedYear": 2022,
+      "status": "Available"
+    },
+    {
+      "id": 33,
+      "title": "Book Title 33",
+      "author": "Author 19",
+      "genre": "Science Fiction",
+      "publishedYear": 2022,
+      "status": "Available"
+    },
+    {
+      "id": 34,
+      "title": "Book Title 34",
+      "author": "Author 22",
+      "genre": "Fantasy",
+      "publishedYear": 2023,
+      "status": "Available"
+    },
+    {
+      "id": 35,
+      "title": "Book Title 35",
+      "author": "Author 1",
+      "genre": "Romance",
+      "publishedYear": 1993,
+      "status": "Available"
+    },
+    {
+      "id": 36,
+      "title": "Book Title 36",
+      "author": "Author 25",
+      "genre": "Fantasy",
+      "publishedYear": 1990,
+      "status": "Available"
+    },
+    {
+      "id": 37,
+      "title": "Book Title 37",
+      "author": "Author 16",
+      "genre": "Educational",
+      "publishedYear": 1999,
+      "status": "Available"
+    },
+    {
+      "id": 38,
+      "title": "Book Title 38",
+      "author": "Author 19",
+      "genre": "Mystery",
+      "publishedYear": 1994,
+      "status": "Available"
+    },
+    {
+      "id": 39,
+      "title": "Book Title 39",
+      "author": "Author 39",
+      "genre": "Educational",
+      "publishedYear": 1980,
+      "status": "Available"
+    },
+    {
+      "id": 40,
+      "title": "Book Title 40",
+      "author": "Author 12",
+      "genre": "Mystery",
+      "publishedYear": 2021,
+      "status": "Issued"
+    },
+    {
+      "id": 41,
+      "title": "Book Title 41",
+      "author": "Author 4",
+      "genre": "Educational",
+      "publishedYear": 2001,
+      "status": "Issued"
+    },
+    {
+      "id": 42,
+      "title": "Book Title 42",
+      "author": "Author 18",
+      "genre": "Educational",
+      "publishedYear": 2002,
+      "status": "Available"
+    },
+    {
+      "id": 43,
+      "title": "Book Title 43",
+      "author": "Author 45",
+      "genre": "Science Fiction",
+      "publishedYear": 2022,
+      "status": "Available"
+    },
+    {
+      "id": 44,
+      "title": "Book Title 44",
+      "author": "Author 21",
+      "genre": "Mystery",
+      "publishedYear": 2003,
+      "status": "Issued"
+    },
+    {
+      "id": 45,
+      "title": "Book Title 45",
+      "author": "Author 20",
+      "genre": "Fantasy",
+      "publishedYear": 1984,
+      "status": "Issued"
+    },
+    {
+      "id": 46,
+      "title": "Book Title 46",
+      "author": "Author 36",
+      "genre": "Science Fiction",
+      "publishedYear": 1994,
+      "status": "Available"
+    },
+    {
+      "id": 47,
+      "title": "Book Title 47",
+      "author": "Author 44",
+      "genre": "Educational",
+      "publishedYear": 2010,
+      "status": "Issued"
+    },
+    {
+      "id": 48,
+      "title": "Book Title 48",
+      "author": "Author 30",
+      "genre": "Mystery",
+      "publishedYear": 2011,
+      "status": "Issued"
+    },
+    {
+      "id": 49,
+      "title": "Book Title 49",
+      "author": "Author 17",
+      "genre": "Fantasy",
+      "publishedYear": 1980,
+      "status": "Issued"
+    },
+    {
+      "id": 50,
+      "title": "Book Title 50",
+      "author": "Author 13",
+      "genre": "Romance",
+      "publishedYear": 2001,
+      "status": "Issued"
+    },
+    {
+      "id": 51,
+      "title": "Book Title 51",
+      "author": "Author 22",
+      "genre": "Science Fiction",
+      "publishedYear": 2020,
+      "status": "Issued"
+    },
+    {
+      "id": 52,
+      "title": "Book Title 52",
+      "author": "Author 26",
+      "genre": "Fantasy",
+      "publishedYear": 1991,
+      "status": "Available"
+    },
+    {
+      "id": 53,
+      "title": "Book Title 53",
+      "author": "Author 32",
+      "genre": "Science Fiction",
+      "publishedYear": 2002,
+      "status": "Issued"
+    },
+    {
+      "id": 54,
+      "title": "Book Title 54",
+      "author": "Author 2",
+      "genre": "Fantasy",
+      "publishedYear": 1996,
+      "status": "Issued"
+    },
+    {
+      "id": 55,
+      "title": "Book Title 55",
+      "author": "Author 43",
+      "genre": "Fantasy",
+      "publishedYear": 2008,
+      "status": "Issued"
+    },
+    {
+      "id": 56,
+      "title": "Book Title 56",
+      "author": "Author 45",
+      "genre": "Romance",
+      "publishedYear": 1983,
+      "status": "Issued"
+    },
+    {
+      "id": 57,
+      "title": "Book Title 57",
+      "author": "Author 27",
+      "genre": "Educational",
+      "publishedYear": 2006,
+      "status": "Issued"
+    },
+    {
+      "id": 58,
+      "title": "Book Title 58",
+      "author": "Author 37",
+      "genre": "History",
+      "publishedYear": 1981,
+      "status": "Available"
+    },
+    {
+      "id": 59,
+      "title": "Book Title 59",
+      "author": "Author 3",
+      "genre": "Romance",
+      "publishedYear": 1997,
+      "status": "Available"
+    },
+    {
+      "id": 60,
+      "title": "Book Title 60",
+      "author": "Author 36",
+      "genre": "Mystery",
+      "publishedYear": 1988,
+      "status": "Issued"
+    },
+    {
+      "id": 61,
+      "title": "Book Title 61",
+      "author": "Author 44",
+      "genre": "Romance",
+      "publishedYear": 2023,
+      "status": "Issued"
+    },
+    {
+      "id": 62,
+      "title": "Book Title 62",
+      "author": "Author 38",
+      "genre": "Educational",
+      "publishedYear": 2015,
+      "status": "Available"
+    },
+    {
+      "id": 63,
+      "title": "Book Title 63",
+      "author": "Author 29",
+      "genre": "History",
+      "publishedYear": 2018,
+      "status": "Issued"
+    },
+    {
+      "id": 64,
+      "title": "Book Title 64",
+      "author": "Author 28",
+      "genre": "Educational",
+      "publishedYear": 2015,
+      "status": "Available"
+    },
+    {
+      "id": 65,
+      "title": "Book Title 65",
+      "author": "Author 50",
+      "genre": "Fantasy",
+      "publishedYear": 1991,
+      "status": "Available"
+    },
+    {
+      "id": 66,
+      "title": "Book Title 66",
+      "author": "Author 23",
+      "genre": "Mystery",
+      "publishedYear": 2019,
+      "status": "Available"
+    },
+    {
+      "id": 67,
+      "title": "Book Title 67",
+      "author": "Author 36",
+      "genre": "Mystery",
+      "publishedYear": 1994,
+      "status": "Issued"
+    },
+    {
+      "id": 68,
+      "title": "Book Title 68",
+      "author": "Author 40",
+      "genre": "Science Fiction",
+      "publishedYear": 1999,
+      "status": "Available"
+    },
+    {
+      "id": 69,
+      "title": "Book Title 69",
+      "author": "Author 48",
+      "genre": "Romance",
+      "publishedYear": 1990,
+      "status": "Available"
+    },
+    {
+      "id": 70,
+      "title": "Book Title 70",
+      "author": "Author 33",
+      "genre": "Mystery",
+      "publishedYear": 2021,
+      "status": "Issued"
+    },
+    {
+      "id": 71,
+      "title": "Book Title 71",
+      "author": "Author 45",
+      "genre": "Science Fiction",
+      "publishedYear": 1982,
+      "status": "Issued"
+    },
+    {
+      "id": 72,
+      "title": "Book Title 72",
+      "author": "Author 31",
+      "genre": "History",
+      "publishedYear": 2018,
+      "status": "Available"
+    },
+    {
+      "id": 73,
+      "title": "Book Title 73",
+      "author": "Author 30",
+      "genre": "Fantasy",
+      "publishedYear": 2016,
+      "status": "Issued"
+    },
+    {
+      "id": 74,
+      "title": "Book Title 74",
+      "author": "Author 16",
+      "genre": "Science Fiction",
+      "publishedYear": 2019,
+      "status": "Available"
+    },
+    {
+      "id": 75,
+      "title": "Book Title 75",
+      "author": "Author 18",
+      "genre": "Educational",
+      "publishedYear": 1997,
+      "status": "Issued"
+    },
+    {
+      "id": 76,
+      "title": "Book Title 76",
+      "author": "Author 4",
+      "genre": "Romance",
+      "publishedYear": 1985,
+      "status": "Issued"
+    },
+    {
+      "id": 77,
+      "title": "Book Title 77",
+      "author": "Author 29",
+      "genre": "Mystery",
+      "publishedYear": 1988,
+      "status": "Available"
+    },
+    {
+      "id": 78,
+      "title": "Book Title 78",
+      "author": "Author 44",
+      "genre": "Educational",
+      "publishedYear": 1981,
+      "status": "Issued"
+    },
+    {
+      "id": 79,
+      "title": "Book Title 79",
+      "author": "Author 15",
+      "genre": "Fantasy",
+      "publishedYear": 1993,
+      "status": "Available"
+    },
+    {
+      "id": 80,
+      "title": "Book Title 80",
+      "author": "Author 30",
+      "genre": "History",
+      "publishedYear": 2006,
+      "status": "Issued"
+    },
+    {
+      "id": 81,
+      "title": "Book Title 81",
+      "author": "Author 22",
+      "genre": "Science Fiction",
+      "publishedYear": 2013,
+      "status": "Issued"
+    },
+    {
+      "id": 82,
+      "title": "Book Title 82",
+      "author": "Author 16",
+      "genre": "Science Fiction",
+      "publishedYear": 2012,
+      "status": "Available"
+    },
+    {
+      "id": 83,
+      "title": "Book Title 83",
+      "author": "Author 26",
+      "genre": "Mystery",
+      "publishedYear": 2006,
+      "status": "Available"
+    },
+    {
+      "id": 84,
+      "title": "Book Title 84",
+      "author": "Author 48",
+      "genre": "Mystery",
+      "publishedYear": 2015,
+      "status": "Available"
+    },
+    {
+      "id": 85,
+      "title": "Book Title 85",
+      "author": "Author 23",
+      "genre": "Romance",
+      "publishedYear": 2013,
+      "status": "Available"
+    },
+    {
+      "id": 86,
+      "title": "Book Title 86",
+      "author": "Author 44",
+      "genre": "Romance",
+      "publishedYear": 2000,
+      "status": "Available"
+    },
+    {
+      "id": 87,
+      "title": "Book Title 87",
+      "author": "Author 20",
+      "genre": "Science Fiction",
+      "publishedYear": 2018,
+      "status": "Issued"
+    },
+    {
+      "id": 88,
+      "title": "Book Title 88",
+      "author": "Author 47",
+      "genre": "History",
+      "publishedYear": 1985,
+      "status": "Issued"
+    },
+    {
+      "id": 89,
+      "title": "Book Title 89",
+      "author": "Author 19",
+      "genre": "Fantasy",
+      "publishedYear": 2001,
+      "status": "Issued"
+    },
+    {
+      "id": 90,
+      "title": "Book Title 90",
+      "author": "Author 45",
+      "genre": "History",
+      "publishedYear": 1999,
+      "status": "Issued"
+    },
+    {
+      "id": 91,
+      "title": "Book Title 91",
+      "author": "Author 48",
+      "genre": "Science Fiction",
+      "publishedYear": 2022,
+      "status": "Issued"
+    },
+    {
+      "id": 92,
+      "title": "Book Title 92",
+      "author": "Author 39",
+      "genre": "Fantasy",
+      "publishedYear": 1997,
+      "status": "Issued"
+    },
+    {
+      "id": 93,
+      "title": "Book Title 93",
+      "author": "Author 26",
+      "genre": "History",
+      "publishedYear": 1989,
+      "status": "Available"
+    },
+    {
+      "id": 94,
+      "title": "Book Title 94",
+      "author": "Author 36",
+      "genre": "Mystery",
+      "publishedYear": 2020,
+      "status": "Available"
+    },
+    {
+      "id": 95,
+      "title": "Book Title 95",
+      "author": "Author 37",
+      "genre": "History",
+      "publishedYear": 2007,
+      "status": "Issued"
+    },
+    {
+      "id": 96,
+      "title": "Book Title 96",
+      "author": "Author 1",
+      "genre": "Mystery",
+      "publishedYear": 1985,
+      "status": "Available"
+    },
+    {
+      "id": 97,
+      "title": "Book Title 97",
+      "author": "Author 47",
+      "genre": "Science Fiction",
+      "publishedYear": 1997,
+      "status": "Available"
+    },
+    {
+      "id": 98,
+      "title": "Book Title 98",
+      "author": "Author 30",
+      "genre": "History",
+      "publishedYear": 1986,
+      "status": "Issued"
+    },
+    {
+      "id": 99,
+      "title": "Book Title 99",
+      "author": "Author 19",
+      "genre": "Mystery",
+      "publishedYear": 2006,
+      "status": "Issued"
+    },
+    {
+      "id": 100,
+      "title": "Book Title 100",
+      "author": "Author 24",
+      "genre": "Romance",
+      "publishedYear": 2011,
+      "status": "Issued"
+    },
+    {
+      "title": "Book Title 1",
+      "author": "Author 39",
+      "genre": "Educational",
+      "publishedYear": "2007",
+      "status": "Available",
+      "id": 101
+    }
+  ]
+}

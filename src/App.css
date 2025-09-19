@@ -1,0 +1,36 @@
+.dashboard-container {
+  padding: 24px;
+  background: #f8f9fa;
+  width: 100%;          /* ✅ full width */
+  overflow-x: auto;     /* ✅ enable scroll if table is wider */
+}
+
+.book-table {
+  width: 100%;          /* ✅ stretch table */
+  border-collapse: collapse;
+  margin-top: 20px;
+  min-width: 1000px;    /* ✅ table keeps layout, scrolls on small screens */
+}
+
+.book-table th,
+.book-table td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #e0e0e0;
+  text-align: left;
+  white-space: nowrap;  /* ✅ prevent breaking text */
+}
+
+.book-table tr:hover {
+  background-color: #f1f1f1;
+}
+
+@media (max-width: 767px) {
+  .dashboard-container {
+    padding: 8px;
+    overflow-x: auto;   /* ✅ extra safety for mobile */
+  }
+  .book-table th,
+  .book-table td {
+    padding: 6px 10px;
+  }
+}
